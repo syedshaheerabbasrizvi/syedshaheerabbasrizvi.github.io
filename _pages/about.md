@@ -24,10 +24,14 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a final-year Electrical Engineering undergraduate at [Habib University](https://habib.edu.pk), Karachi, specialising in autonomous systems with a focus on control, perception, and intelligence.
+Hello! I'm Shaheer.
 
-My research spans explainable AI, computer vision, robotics, and embedded systems. I am currently working on a collaborative human-robot gantry system for [Dawlance](https://www.dawlance.com.pk), a multispectral milk adulteration detection system, and an AI/ML internship at [FarmEvo Technologies](https://farmevo.ai), where I work on vision-language models for agricultural applications.
+I recently graduated as Valedictorian with a BS in Electrical Engineering from [Habib University](https://habib.edu.pk), Karachi. I now work as a Trainee Embedded Engineer at [Digitek Engineering](https://digitekeng.com), so I spend most of my time writing Bash and C scripts to automate bringing up networking boards.
 
-I am interested in pursuing a PhD in robotics and AI, with a focus on developing local technological solutions for Pakistan's socioeconomic challenges.
+I want to become a roboticist. I'm interested in understanding what transforms a hunk of metal into something that can see, think, decide, and move. Formally, my research interests are in state estimation, sensor fusion, and SLAM: how can we enable robots to localize and navigate through challenging environments, from tunnels and highways to planetary surfaces?
 
-Note: this portfolio is a work in progress. Expect big changes by the end of March!
+Why do I care? At university, I worked as a research assistant on automating a tow truck in collaboration with Toyota IMC. Seeing the truck autonomously strolling through a plant (using the circuits I'd designed to tap into the wheel encoders and mimic pedal signals) was what persuaded me to go for robotics!
+
+I didn't stop there. For my final year, my team and I built a gantry robot to package and palletize microwaves in partnership with Dawlance. I found myself wearing many hats in this project; one moment, I was configuring enigmatic Yaskawa servo drives and experimenting with FreeRTOS for STM32 firmware, then the next, I was creating a pipeline using a camera to estimate microwave and box poses. This was how I really learnt what going out of my comfort zone looks like, because I never thought I'd give mechatronics a shot.
+
+I'm hoping to get start graduate school soon and try out cutting-edge robots! If you want to chat, feel free to email me using the link below.
